@@ -1,0 +1,100 @@
+[dotenv@17.3.1] injecting env (4) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+[dotenv@17.3.1] injecting env (0) from .env -- tip: ⚙️  override existing env vars with { override: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+Mongo_db connected
+server is running on port 3000
+{
+  error: { message: 'Request Timeout', http_code: 499, name: 'TimeoutError' }
+}
+Error: getaddrinfo ENOTFOUND api.nodemailer.com
+    at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:26) {
+  errno: -3008,
+  code: 'EFETCH',
+  syscall: 'getaddrinfo',
+  hostname: 'api.nodemailer.com',
+  sourceUrl: 'https://api.nodemailer.com/user'
+}
+ValidationError: users validation failed: password: please use strong password
+    at model.validate (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\document.js:2864:36)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\model.js:389:7)
+    at async model.save (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\model.js:663:5)
+    at async Function.create (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\model.js:2750:5)
+    at async C:\Users\HP\Desktop\project 1\backend\routes\users.js:79:18 {
+  errors: {
+    password: ValidatorError: please use strong password
+        at SchemaString.doValidate (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\schemaType.js:1432:13)
+        at model.validate (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\document.js:2842:20)
+        at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+        at async model.$__save (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\model.js:389:7)
+        at async model.save (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\model.js:663:5)
+        at async Function.create (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\model.js:2750:5)
+        at async C:\Users\HP\Desktop\project 1\backend\routes\users.js:79:18 {
+      properties: [Object],
+      kind: 'user defined',
+      path: 'password',
+      value: 'online ',
+      reason: undefined,
+      [Symbol(mongoose#validatorError)]: true
+    }
+  },
+  _message: 'users validation failed'
+}
+ValidationError: users validation failed: password: please use strong password
+    at model.validate (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\document.js:2864:36)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\model.js:389:7)
+    at async model.save (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\model.js:663:5)
+    at async Function.create (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\model.js:2750:5)
+    at async C:\Users\HP\Desktop\project 1\backend\routes\users.js:79:18 {
+  errors: {
+    password: ValidatorError: please use strong password
+        at SchemaString.doValidate (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\schemaType.js:1432:13)
+        at model.validate (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\document.js:2842:20)
+        at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+        at async model.$__save (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\model.js:389:7)
+        at async model.save (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\model.js:663:5)
+        at async Function.create (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\model.js:2750:5)
+        at async C:\Users\HP\Desktop\project 1\backend\routes\users.js:79:18 {
+      properties: [Object],
+      kind: 'user defined',
+      path: 'password',
+      value: 'online @123',
+      reason: undefined,
+      [Symbol(mongoose#validatorError)]: true
+    }
+  },
+  _message: 'users validation failed'
+}
+MongoServerError: E11000 duplicate key error collection: toDo_List.users index: email_1 dup key: { email: "recluse1386@gmail.com" }
+    at InsertOneOperation.handleOk (C:\Users\HP\Desktop\project 1\backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at tryOperation (C:\Users\HP\Desktop\project 1\backend\node_modules\mongodb\lib\operations\execute_operation.js:217:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (C:\Users\HP\Desktop\project 1\backend\node_modules\mongodb\lib\operations\execute_operation.js:80:16)
+    at async Collection.insertOne (C:\Users\HP\Desktop\project 1\backend\node_modules\mongodb\lib\collection.js:154:16)
+    at async model.$__save (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\model.js:424:16)
+    at async model.save (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\model.js:663:5)
+    at async Function.create (C:\Users\HP\Desktop\project 1\backend\node_modules\mongoose\lib\model.js:2750:5)
+    at async C:\Users\HP\Desktop\project 1\backend\routes\users.js:79:18 {
+  errorLabelSet: Set(0) {},
+  errorResponse: {
+    index: 0,
+    code: 11000,
+    errmsg: 'E11000 duplicate key error collection: toDo_List.users index: email_1 dup key: { email: "recluse1386@gmail.com" }',
+    keyPattern: { email: 1 },
+    keyValue: { email: 'recluse1386@gmail.com' }
+  },
+  index: 0,
+  code: 11000,
+  keyPattern: { email: 1 },
+  keyValue: { email: 'recluse1386@gmail.com' }
+}
+Error: connect ETIMEDOUT 95.216.108.161:587
+    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1637:16) {
+  errno: -4039,
+  code: 'ESOCKET',
+  syscall: 'connect',
+  address: '95.216.108.161',
+  port: 587,
+  command: 'CONN'
+}
